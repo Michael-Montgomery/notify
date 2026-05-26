@@ -1,0 +1,196 @@
+.subform { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.subform-topic {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.subform-topic-icon { font-size: 1.8rem; flex-shrink: 0; }
+
+.subform-topic-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 0.25rem;
+}
+
+.subform-topic-desc {
+  font-size: 0.83rem;
+  color: #718096;
+  line-height: 1.5;
+}
+
+/* Step indicator */
+.subform-steps {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.subform-step {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: #a0aec0;
+  font-weight: 500;
+}
+
+.subform-step.active { color: var(--city-primary, #2d3748); font-weight: 700; }
+
+.subform-step span {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #718096;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.subform-step.active span {
+  background: var(--city-btn-primary, #3182ce);
+  color: var(--city-btn-primary-text, #fff);
+}
+
+.subform-step-divider {
+  flex: 1;
+  height: 1px;
+  background: #e2e8f0;
+}
+
+/* Fields */
+.subform-section { display: flex; flex-direction: column; gap: 1.1rem; }
+
+.subform-field { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.subform-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.subform-input {
+  height: 44px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0 0.9rem;
+  font-size: 0.93rem;
+  color: #1a202c;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  font-family: inherit;
+}
+
+.subform-input:focus {
+  border-color: var(--city-accent, #3182ce);
+  box-shadow: 0 0 0 3px rgba(49,130,206,0.15);
+}
+
+.subform-input.has-error { border-color: #e53e3e; }
+
+.subform-error {
+  font-size: 0.8rem;
+  color: #e53e3e;
+  font-weight: 500;
+}
+
+.subform-hint {
+  font-size: 0.78rem;
+  color: #a0aec0;
+}
+
+/* Method selection */
+.subform-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.subform-method {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.7rem 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  position: relative;
+}
+
+.subform-method input[type="checkbox"] { display: none; }
+
+.subform-method.selected {
+  border-color: var(--city-card-accent, #3182ce);
+  background: var(--city-tag-bg, #ebf4ff);
+}
+
+.subform-method-icon { font-size: 1.1rem; flex-shrink: 0; }
+
+.subform-method-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #2d3748;
+  flex: 1;
+}
+
+.subform-check {
+  font-size: 0.85rem;
+  color: var(--city-card-accent, #3182ce);
+  font-weight: 700;
+}
+
+/* Privacy */
+.subform-privacy {
+  background: #f0fff4;
+  border: 1px solid #c6f6d5;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 0.8rem;
+  color: #276749;
+  line-height: 1.5;
+}
+
+/* Actions */
+.subform-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  padding-top: 0.5rem;
+  border-top: 1px solid #f0f4f8;
+}
+
+/* Done state */
+.subform-done {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+.subform-done-icon { font-size: 3rem; }
+
+.subform-done h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+}
+
+.subform-done p {
+  font-size: 0.93rem;
+  color: #718096;
+  margin: 0;
+  max-width: 340px;
+}

@@ -1,0 +1,128 @@
+.city-card {
+  background: #fff;
+  border: 2px solid #e8edf2;
+  border-radius: 14px;
+  padding: 1.5rem;
+  text-align: left;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.15s, border-color 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.city-card:hover {
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  transform: translateY(-3px);
+  border-color: var(--card-primary, #3182ce);
+}
+
+.city-card-stripe {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--card-primary, #3182ce),
+    var(--card-secondary, #e53e3e)
+  );
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.city-card:hover .city-card-stripe { opacity: 1; }
+
+.city-card-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.city-card-mark {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--card-primary, #3182ce);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.city-card-location { flex: 1; }
+
+.city-card-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a202c;
+  line-height: 1.2;
+}
+
+.city-card-state {
+  font-size: 0.78rem;
+  color: #a0aec0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  margin-top: 0.1rem;
+}
+
+.city-card-sub-badge {
+  background: var(--card-primary, #3182ce);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.city-card-tagline {
+  font-size: 0.85rem;
+  color: #718096;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.city-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.city-card-topics {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.city-card-topic-pill {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: #f0f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+.city-card-topic-more {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #718096;
+}
+
+.city-card-cta {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--card-primary, #3182ce);
+}
